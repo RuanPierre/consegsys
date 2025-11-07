@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!--   Google Tag Manager   -->
+    <script>
+        (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-XXXXXXXX'); // ALTERAR O ID DO GTM
+    </script>
+    <!-- End Google Tag Manager -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obrigado!</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #171339;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            color: #ffffff;
+            padding-bottom: 120px;
+        }
+
+        .obrigado-container {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            max-width: 600px;
+            width: 90%;
+        }
+
+        .obrigado-star {
+            color: #1a5f86;
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        .obrigado-title {
+            color: #171339;
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .obrigado-message {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            color: #171339;
+        }
+
+        .obrigado-footer {
+            background-color: #171339;
+            padding: 30px 20px;
+            width: 100%;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #ffffff;
+            margin-top: 60px;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+        }
+
+        .obrigado-footer p {
+            margin: 0 0 10px 0;
+        }
+
+        .obrigado-footer a {
+            color: #ffffff;
+            text-decoration: none;
+            display: block;
+        }
+
+        .obrigado-footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            .obrigado-container {
+                padding: 30px 20px;
+                width: 85%;
+            }
+
+            .obrigado-title {
+                font-size: 1.8rem;
+            }
+
+            .obrigado-message {
+                font-size: 1rem;
+            }
+
+            .obrigado-star {
+                font-size: 1.3rem;
+            }
+
+            .obrigado-footer {
+                font-size: 0.75rem;
+                margin-top: 30px;
+                padding: 15px 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXXX"
+        height="0" width="0" style="display:none;visibility:hidden"></iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    
+    <div class="obrigado-container">
+        <div class="obrigado-star">⭐ Obrigado!</div>
+        <h2 class="obrigado-title">Seu cadastro foi realizado!</h2>
+        <p class="obrigado-message">Nossa equipe irá entrar em contato com você para conhecer um pouco mais do seu negócio.</p>
+    </div>
+
+    <div class="obrigado-footer">
+        <p>Consegsys - Copyright © 2025 Todos os direitos reservados.</p>
+        <a href="/politica-de-privacidade">Política de Privacidade</a>
+    </div>
+    
+    <script>
+        // Aguarda o carregamento completo do documento HTML antes de executar o script.
+        document.addEventListener("DOMContentLoaded", function () {
+        
+        // Limpa os dados do localStorage após o uso
+        // Este passo garante que a próxima visita ao formulário comece do zero.
+        localStorage.removeItem('utm_source');
+        localStorage.removeItem('utm_campaign');
+        localStorage.removeItem('utm_term');
+        localStorage.removeItem('utm_content');
+        });
+    </script>
+</body>
+</html>

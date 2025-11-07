@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - Qualificação</title>
+    <link rel="stylesheet" href="style.css">
+    
+        <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-KXLNGDKD');</script>
+        <!-- End Google Tag Manager -->
+</head>
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KXLNGDKD"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+    
+    <!-- End Google Tag Manager (noscript) -->
+    
+    <div class="form-container">
+        <div class="progress-bar-container">
+            <div class="progress-bar"></div>
+        </div>
+
+        <div class="step active-step" data-step="1">
+            <h2 class="question-title">Qual o seu nome?</h2>
+            <div class="input-group">
+                <input type="text" id="nome" name="nome" placeholder="Digite seu nome...">
+            </div>
+            <button class="next-btn primary-btn">Próximo</button>
+        </div>
+
+        <div class="step" data-step="2">
+            <h2 class="question-title">Nome da sua empresa?</h2>
+            <div class="input-group">
+                <input type="text" id="empresa" name="empresa" placeholder="Digite o nome da empresa...">
+            </div>
+            <button class="next-btn primary-btn">Próximo</button>
+        </div>
+
+        <div class="step" data-step="3">
+            <h2 class="question-title">Você já utiliza algum sistema de CRM ou BI atualmente?</h2>
+            <div class="options-group">
+                <label><input type="radio" name="crm_bi" value="Sim, já utilizo"><span>Sim, já utilizo</span></label>
+                <label><input type="radio" name="crm_bi" value="Não utilizo"><span>Não utilizo</span></label>
+                <label><input type="radio" name="crm_bi" value="Não sei o que é isso"><span>Não sei o que é isso</span></label>
+            </div>
+            <button class="next-btn primary-btn" disabled>Próximo</button>
+        </div>
+
+        <div class="step" data-step="4">
+            <h2 class="question-title">Quantas pessoas utilizariam a solução?</h2>
+            <div class="options-group">
+                <label><input type="radio" name="pessoas" value="1 a 5 pessoas"><span>1 a 5 pessoas</span></label>
+                <label><input type="radio" name="pessoas" value="6 a 10 pessoas"><span>6 a 10 pessoas</span></label>
+                <label><input type="radio" name="pessoas" value="11 a 20 pessoas"><span>11 a 20 pessoas</span></label>
+                <label><input type="radio" name="pessoas" value="Mais de 20 pessoas"><span>Mais de 20 pessoas</span></label>
+            </div>
+            <button class="next-btn primary-btn" disabled>Próximo</button>
+        </div>
+
+        <div class="step" data-step="5">
+            <h2 class="question-title">Qual o segmento da sua empresa?</h2>
+            <div class="options-group">
+                <label><input type="radio" name="segmento" value="Varejo"><span>Varejo</span></label>
+                <label><input type="radio" name="segmento" value="Serviços"><span>Serviços</span></label>
+                <label><input type="radio" name="segmento" value="Indústria"><span>Indústria</span></label>
+                <label><input type="radio" name="segmento" value="Tecnologia"><span>Tecnologia</span></label>
+                <label><input type="radio" name="segmento" value="Saúde"><span>Saúde</span></label>
+                <label><input type="radio" name="segmento" value="Educação"><span>Educação</span></label>
+                <label><input type="radio" name="segmento" value="Outro"><span>Outro</span></label>
+            </div>
+            <button class="next-btn primary-btn" disabled>Próximo</button>
+        </div>
+
+        <div class="step" data-step="6">
+            <h2 class="question-title">Qual é o seu cargo na empresa?</h2>
+            <div class="options-group">
+                <label><input type="radio" name="cargo" value="Proprietário/Sócio"><span>Proprietário/Sócio</span></label>
+                <label><input type="radio" name="cargo" value="Diretor"><span>Diretor</span></label>
+                <label><input type="radio" name="cargo" value="Gerente"><span>Gerente</span></label>
+                <label><input type="radio" name="cargo" value="Coordenador"><span>Coordenador</span></label>
+                <label><input type="radio" name="cargo" value="Analista"><span>Analista</span></label>
+                <label><input type="radio" name="cargo" value="Outro"><span>Outro</span></label>
+            </div>
+            <button class="next-btn primary-btn" disabled>Próximo</button>
+        </div>
+
+        <div class="step" data-step="7">
+            <h2 class="question-title">WhatsApp</h2>
+            <div class="input-group">
+                <input type="tel" id="whatsapp" name="whatsapp" placeholder="Digite seu WhatsApp...">
+            </div>
+            <p class="description">Clique no botão abaixo para finalizar</p>
+            <button id="submit-form-btn" class="primary-btn">Enviar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

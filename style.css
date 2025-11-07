@@ -1,0 +1,177 @@
+/* Importação da fonte personalizada do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #171339;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.form-container {
+    background-color: #ffffff;
+    padding: 3rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.progress-bar-container {
+    width: 100%;
+    background-color: #a7c4c8;
+    height: 8px;
+    border-radius: 4px;
+    margin-bottom: 2rem;
+}
+
+.progress-bar {
+    height: 100%;
+    width: 0%;
+    background-color: #171339;
+    border-radius: 4px;
+    transition: width 0.3s ease-in-out;
+}
+
+.step {
+    display: none;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.step.active-step {
+    display: block;
+}
+
+.question-title {
+    font-size: 1.5rem;
+    color: #171339;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.description {
+    color: #666;
+    margin-bottom: 2rem;
+    font-size: 1rem;
+}
+
+.input-group {
+    margin-bottom: 1.5rem;
+    text-align: left;
+}
+
+.input-group input[type="text"],
+.input-group input[type="tel"] {
+    width: 100%;
+    padding: 14px;
+    font-size: 1rem;
+    border: 2px solid #a7c4c8;
+    border-radius: 8px;
+    box-sizing: border-box;
+    background-color: #ffffff;
+    color: #171339;
+    transition: border-color 0.3s;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #1a5f86;
+    box-shadow: 0 0 0 3px rgba(26, 95, 134, 0.1);
+}
+
+.options-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 1.5rem;
+    text-align: left;
+}
+
+.options-group label {
+    display: block;
+    padding: 14px 18px;
+    border: 2px solid #a7c4c8;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s;
+    background-color: #ffffff;
+    color: #171339;
+    font-weight: 500;
+}
+
+.options-group label:hover {
+    background-color: #f8f9fa;
+    border-color: #1a5f86;
+}
+
+.options-group input[type="radio"] {
+    margin-right: 10px;
+    accent-color: #1a5f86;
+}
+
+.options-group input[type="radio"]:checked + span {
+    font-weight: 600;
+}
+
+.options-group label:has(input:checked) {
+    background-color: #e8f4f8;
+    border-color: #1a5f86;
+}
+
+.primary-btn {
+    display: inline-block;
+    padding: 14px 32px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: #1a5f86;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s;
+    box-shadow: 0 2px 4px rgba(26, 95, 134, 0.2);
+}
+
+.primary-btn:hover {
+    background-color: #144a6b;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(26, 95, 134, 0.3);
+}
+
+.primary-btn:disabled {
+    background-color: #a7c4c8;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+@keyframes fadeIn {
+    from { 
+        opacity: 0; 
+        transform: translateY(10px); 
+    }
+    to { 
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}
+
+/* Ajustes para telas menores, como celulares */
+@media (max-width: 600px) {
+    .form-container {
+        padding: 2rem 1.5rem;
+    }
+
+    .question-title {
+        font-size: 1.3rem;
+    }
+}
